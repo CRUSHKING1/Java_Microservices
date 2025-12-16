@@ -1,0 +1,65 @@
+package com.tcs.service;
+
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
+import com.tcs.client.OrderClient;
+import com.tcs.entity.User;
+import com.tcs.repository.UserRepository;
+@Service
+public class UserServiceImpl implements UserService {
+
+	
+	UserRepository repo;
+	OrderClient oclient;
+	
+	public UserServiceImpl(UserRepository repo,OrderClient oclient){
+		this.oclient = oclient;
+		this.repo = repo;
+		
+	}
+	 
+	@Override
+	public User addUser(User user) {
+		
+		return ;
+	}
+
+	@Override
+	public List<User> getAllUser() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public User getUserById() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public User updateUserbyId(long id, User user) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public String deleteUserById(long id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<OrderClient> getAllOrders() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public OrderClient getOrderById() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

@@ -1,0 +1,18 @@
+package com.tcs.exception;
+
+public class IllegalStateException extends Exception{
+
+	public IllegalStateException() {
+		super();
+		
+	}
+
+	public IllegalStateException(String message) {
+		super(message);
+		
+	}
+
+	
+	
+	
+}

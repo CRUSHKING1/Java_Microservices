@@ -1,0 +1,5 @@
+package com.tcs.irctc.dto;
+
+public class TicketResponseDTO {
+
+}

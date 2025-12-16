@@ -1,0 +1,23 @@
+package com.tcs.entity;
+
+package com.tcs.entity;
+
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Entity
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class Employee {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Integer empId;
+
+    private String name;
+    private String dept;
+    private Integer assetId;   // Laptop / Asset assigned
+}

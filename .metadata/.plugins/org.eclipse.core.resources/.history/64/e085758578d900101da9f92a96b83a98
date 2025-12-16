@@ -1,0 +1,8 @@
+package com.tcs.exception;
+
+import org.springframework.web.bind.annotation.RestControllerAdvice;
+
+@RestControllerAdvices
+public class GlobalException {
+
+}

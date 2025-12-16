@@ -1,0 +1,5 @@
+package com.tcs.irctc.repository;
+
+public class TrainRepository {
+
+}

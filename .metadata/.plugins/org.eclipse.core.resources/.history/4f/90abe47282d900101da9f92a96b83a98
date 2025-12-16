@@ -1,0 +1,77 @@
+package com.tcs.service;
+
+import java.util.List;
+import java.util.Map;
+import java.util.Optional;
+
+import org.springframework.beans.factory.annotation.Autowired;
+
+import com.tcs.entity.Employee;
+import com.tcs.exception.EmployeeNotFoundException;
+import com.tcs.repository.EmployeeRepository;
+
+public class EmployeeServiceImpl implements EmployeeService {
+
+	
+	 @Autowired
+	 EmployeeRepository emprepo;
+	@Override
+	public Employee createEmployee(Employee emp) {
+	   
+		return emprepo.save(emp);
+		 
+	}
+
+	@Override
+	public Employee updateEmployee(Integer id, Map<String, Integer> map)
+	        throws EmployeeNotFoundException {
+
+	    Employee emp = emprepo.findById(id)
+	            .orElseThrow(() -> new EmployeeNotFoundException("Employee Id Not Found"));
+
+	    Integer assetId = map.get("assetId");
+
+	    if (assetId == null) {
+	        throw new RuntimeException("assest ID not found");
+	    }
+
+	    // 🔴 Check if asset is already assigned to another employee
+	    Optional<Employee> existingEmployee = emprepo.findByAssetId(assetId);
+
+	    if (existingEmployee.isPresent()
+	            && !existingEmployee.get().getEmpId().equals(id)) {
+
+	        throw new IllegalStateException(
+	                "Asset ID " + assetId + " is already assigned to another employee");
+	    }
+
+	    emp.setAssetId(assetId);
+	    return emprepo.save(emp);
+	}
+
+
+	@Override
+	public Employee getEmployeeById(Integer Id) throws EmployeeNotFoundException {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<Employee> getAllEmployee() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public Employee updateEmployeeDetails(Integer id, Employee emp) throws EmployeeNotFoundException {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public String deleteEmployeeById(Integer id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

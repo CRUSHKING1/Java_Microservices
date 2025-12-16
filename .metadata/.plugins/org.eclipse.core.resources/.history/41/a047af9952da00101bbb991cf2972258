@@ -1,0 +1,25 @@
+package com.tcs.irctc.controller;
+
+import org.apache.catalina.connector.Response;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RestControllerAdvice;
+
+import com.tcs.irctc.dto.TicketRequestDTO;
+import com.tcs.irctc.dto.TicketResponseDTO;
+import com.tcs.irctc.exception.ResourceNotFoundException;
+import com.tcs.irctc.service.TicketService;
+
+@RestControllerAdvice
+public class TicketController {
+     
+	@Autowired
+	public TicketService ticketservice;
+	
+	@PostMapping("/tickets")
+	TicketResponseDTO createBooking( @RequestBody TicketRequestDTO ticketdto ) throws ResourceNotFoundException {
+		System.out.println(ticketdto);
+		return 	ticketservice.bookTicket(ticketdto);
+	}
+}

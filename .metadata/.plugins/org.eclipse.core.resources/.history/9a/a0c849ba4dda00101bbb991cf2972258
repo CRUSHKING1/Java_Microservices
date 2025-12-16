@@ -1,0 +1,33 @@
+package com.tcs.irctc.service;
+
+import java.time.LocalDate;
+import java.util.List;
+import java.util.Map;
+
+import org.springframework.stereotype.Service;
+
+import com.tcs.irctc.dto.TicketRequestDTO;
+import com.tcs.irctc.dto.TicketResponseDTO;
+import com.tcs.irctc.repository.TicketRepository;
+import com.tcs.irctc.repository.TrainRepository;
+
+
+public interface TicketService {
+    
+	TicketResponseDTO bookTicket(TicketRequestDTO ticketDTO);
+	List<TicketResponseDTO> getAllNonDeletedTickets();
+	TicketResponseDTO getTicketById(Long id);
+	TicketResponseDTO updateTicketDetails(Long id, TicketRequestDTO ticketDTO);
+	TicketResponseDTO cancelTicketById(Long id);
+	TicketResponseDTO restoreCancelTicket(Long id);
+	TicketResponseDTO searchTicket(Long id);//same as get by id
+	List<TicketResponseDTO> getHighFareTickets();
+	List<TicketResponseDTO> getTicketsByTravelDate(Map<String, LocalDate>map);
+	//another need to be implemneted
+	
+	
+	
+	
+	 
+	
+}

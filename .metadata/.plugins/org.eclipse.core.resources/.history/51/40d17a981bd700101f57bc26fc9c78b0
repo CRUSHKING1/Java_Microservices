@@ -1,0 +1,7 @@
+package com.tcs.repository;
+
+import org.hibernate.boot.jaxb.mapping.spi.JaxbPersistentAttribute;
+
+public interface ProductRepository extends JaxbPersistentAttribute {
+
+}

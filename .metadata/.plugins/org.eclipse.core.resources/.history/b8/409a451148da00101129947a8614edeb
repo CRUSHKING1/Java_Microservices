@@ -1,0 +1,5 @@
+package com.tcs.irctc.service;
+
+public interface TicketService {
+
+}

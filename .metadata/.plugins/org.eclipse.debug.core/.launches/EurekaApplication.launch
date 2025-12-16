@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="org.eclipse.linuxtools.jdt.docker.launcher.JavaAppInContainerLaunchConfigurationType">
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_PATHS">
+        <listEntry value="/eureka/src/main/java/com/tcs/EurekaApplication.java"/>
+    </listAttribute>
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_TYPES">
+        <listEntry value="1"/>
+    </listAttribute>
+    <booleanAttribute key="org.eclipse.jdt.launching.ATTR_EXCLUDE_TEST_CODE" value="true"/>
+    <stringAttribute key="org.eclipse.jdt.launching.MAIN_TYPE" value="com.tcs.EurekaApplication"/>
+    <stringAttribute key="org.eclipse.jdt.launching.MODULE_NAME" value=""/>
+    <stringAttribute key="org.eclipse.jdt.launching.PROJECT_ATTR" value="eureka"/>
+    <stringAttribute key="org.eclipse.linuxtools.jdt.docker.launcher.connection.uri" value="unix:///var/run/docker.sock"/>
+    <stringAttribute key="org.eclipse.linuxtools.jdt.docker.launcher.image.id" value="sha256:d678b69c0381cc533b79b47bfae6de2fe195a6d11855fd36433748d409211f4f"/>
+</launchConfiguration>

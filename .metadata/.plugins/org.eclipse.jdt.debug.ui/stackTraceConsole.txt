@@ -1,0 +1,6 @@
+INSERT INTO trains (train_id, source, destination, ac_fare, non_ac_fare, sleeper_fare, available_seats)
+VALUES
+    (1, 'Mumbai', 'Delhi', 2000, 1500, 1200, 100),
+    (2, 'Delhi', 'Kolkata', 2500, 1800, 1500, 100),
+    (3, 'Chennai', 'Bangalore', 1800, 1200, 1000, 100),
+    (4, 'Mumbai', 'Bangalore', 2200, 1600, 1300, 100);

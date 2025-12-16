@@ -1,0 +1,5 @@
+package com.tcs.irctc.utility;
+
+public class TicketMapper {
+
+}

@@ -1,0 +1,129 @@
+package com.tcs.irctc.service;
+
+import java.security.Timestamp;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.util.List;
+import java.util.Map;
+
+import org.springframework.stereotype.Service;
+
+import com.tcs.irctc.dto.TicketRequestDTO;
+import com.tcs.irctc.dto.TicketResponseDTO;
+import com.tcs.irctc.entity.Ticket;
+import com.tcs.irctc.entity.Train;
+import com.tcs.irctc.exception.ResourceNotFoundException;
+import com.tcs.irctc.repository.TicketRepository;
+import com.tcs.irctc.repository.TrainRepository;
+import com.tcs.irctc.utility.TicketMapper;
+
+@Service
+public class TicketServiceImpl implements TicketService {
+
+	public TrainRepository trainrepo;
+	public TicketRepository ticketrepo;
+	public TicketMapper ticketmapper;
+	
+	
+	//construter injection
+	public TicketServiceImpl(TrainRepository trainrepo, TicketRepository ticketrepo,TicketMapper ticketmapper) {
+		this.trainrepo = trainrepo;
+		this.ticketrepo = ticketrepo;
+		this.ticketmapper=ticketmapper;
+	}
+
+	@Override
+	public TicketResponseDTO bookTicket(TicketRequestDTO ticketDTO) throws ResourceNotFoundException {
+		
+		
+		
+		Ticket ticket = ticketmapper.toEntity(ticketDTO);
+		
+		Train train=trainrepo.findById(ticket.getTrainId()).orElseThrow(()->new ResourceNotFoundException("Train Not Found"));
+		
+		
+		if(train.getAvailableSeats()<=0)throw new ResourceNotFoundException("No Seats Available");
+		
+		train.setAvailableSeats(train.getAvailableSeats()-1);
+		String seatType=ticket.getSeatType();
+		if(ticket.getBookingType().equalsIgnoreCase("TATKAL")) {
+			
+			if(seatType.equalsIgnoreCase("AC"))
+			{
+				ticket.setFare(train.getAcFare()*1.25);
+			}else if(seatType.equalsIgnoreCase("NON-AC")) {
+				ticket.setFare(train.getNonAcFare()*1.25);
+			}else {
+				ticket.setFare(train.getSleeperFare()*1.25);
+			}
+		}else{
+			
+			if(seatType.equalsIgnoreCase("AC"))
+			{
+				ticket.setFare(train.getAcFare());
+			}else if(seatType.equalsIgnoreCase("NON-AC")) {
+				ticket.setFare(train.getNonAcFare());
+			}else {
+				ticket.setFare(train.getSleeperFare());
+			}
+			
+		}
+		ticket.setStatus("BOOKED");
+		
+		ticket = ticketrepo.save(ticket);
+		
+		TicketResponseDTO responseDTO= ticketmapper.toResponseDTO(ticket);
+		
+		
+		return responseDTO;
+	}
+
+	@Override
+	public List<TicketResponseDTO> getAllNonDeletedTickets() {
+	
+		return null;
+	}
+
+	@Override
+	public TicketResponseDTO getTicketById(Long id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public TicketResponseDTO updateTicketDetails(Long id, TicketRequestDTO ticketDTO) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public TicketResponseDTO cancelTicketById(Long id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public TicketResponseDTO restoreCancelTicket(Long id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public TicketResponseDTO searchTicket(Long id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<TicketResponseDTO> getHighFareTickets() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<TicketResponseDTO> getTicketsByTravelDate(Map<String, LocalDate> map) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

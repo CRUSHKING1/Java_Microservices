@@ -1,0 +1,13 @@
+package com.tcs.client;
+
+import lombok.Getter;
+import lombok.Setter;
+
+
+public class OrderClient {
+   
+	    private Long id;
+	    private Long productId;
+	    private Integer quantity;
+	    private Double totalPrice;
+} 

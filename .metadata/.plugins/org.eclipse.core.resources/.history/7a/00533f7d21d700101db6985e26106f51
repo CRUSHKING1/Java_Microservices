@@ -1,0 +1,9 @@
+package com.tcs.service;
+
+public interface ProductService {
+    Product save(Product p);
+    List<Product> getAll();
+    Product getById(Long id);
+    Product update(Long id, Product p);
+    void delete(Long id);
+}

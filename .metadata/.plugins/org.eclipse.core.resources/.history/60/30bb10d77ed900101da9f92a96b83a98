@@ -1,0 +1,46 @@
+package com.tcs.service;
+
+import java.util.List;
+
+import com.tcs.exception.EmployeeNotFoundException;
+
+public class Employee implements EmployeeService {
+
+	@Override
+	public com.tcs.entity.Employee createEmployee(com.tcs.entity.Employee emp) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public com.tcs.entity.Employee updateEmployee(com.tcs.entity.Employee emp) throws EmployeeNotFoundException {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public com.tcs.entity.Employee getEmployeeById(Integer Id) throws EmployeeNotFoundException {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<com.tcs.entity.Employee> getAllEmployee() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public com.tcs.entity.Employee updateEmployeeDetails(Integer id, com.tcs.entity.Employee emp)
+			throws EmployeeNotFoundException {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public String deleteEmployeeById(Integer id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

@@ -1,0 +1,24 @@
+package com.tcs.dto;
+
+
+public class LaptopMapper {
+
+    public static Laptop toEntity(LaptopRequestDTO dto) {
+        Laptop laptop = new Laptop();
+        laptop.setCompanyName(dto.getCompanyName());
+        laptop.setManufactureDate(dto.getManufactureDate());
+        laptop.setPerformance(dto.getPerformance());
+        laptop.setAssigned(true); // business logic
+        return laptop;
+    }
+
+    public static LaptopResponseDTO toDto(Laptop laptop) {
+        LaptopResponseDTO dto = new LaptopResponseDTO();
+        dto.setAssetId(laptop.getAssetId());
+        dto.setCompanyName(laptop.getCompanyName());
+        dto.setManufactureDate(laptop.getManufactureDate());
+        dto.setPerformance(laptop.getPerformance());
+        dto.setAssigned(laptop.getAssigned());
+        return dto;
+    }
+}

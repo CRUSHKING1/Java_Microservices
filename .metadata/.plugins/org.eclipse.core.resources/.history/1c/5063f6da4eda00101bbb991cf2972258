@@ -1,0 +1,66 @@
+package com.tcs.irctc.service;
+
+import java.time.LocalDate;
+import java.util.List;
+import java.util.Map;
+
+import com.tcs.irctc.dto.TicketRequestDTO;
+import com.tcs.irctc.dto.TicketResponseDTO;
+
+public class TicketServiceImpl implements TicketService {
+
+	@Override
+	public TicketResponseDTO bookTicket(TicketRequestDTO ticketDTO) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<TicketResponseDTO> getAllNonDeletedTickets() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public TicketResponseDTO getTicketById(Long id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public TicketResponseDTO updateTicketDetails(Long id, TicketRequestDTO ticketDTO) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public TicketResponseDTO cancelTicketById(Long id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public TicketResponseDTO restoreCancelTicket(Long id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public TicketResponseDTO searchTicket(Long id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<TicketResponseDTO> getHighFareTickets() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<TicketResponseDTO> getTicketsByTravelDate(Map<String, LocalDate> map) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}
