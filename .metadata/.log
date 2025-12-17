@@ -2242,3 +2242,510 @@ java.lang.InterruptedException
 
 !ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-16 09:46:15.849
 !MESSAGE Classpath changed for project: irctcapplication
+!SESSION 2025-12-16 15:22:58.546 -----------------------------------------------
+eclipse.buildId=4.23.1.202406150140
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os linux -ws gtk -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+!ENTRY ch.qos.logback.classic 1 0 2025-12-16 15:23:05.297
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.core.resources 2 10035 2025-12-16 15:23:24.647
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY ch.qos.logback.classic 1 0 2025-12-16 15:23:25.704
+!MESSAGE Logback config file: /home/labuser/Documents/TCS_ANOTHER_WP/.metadata/.plugins/org.eclipse.m2e.logback/logback.2.6.1.20240411-1122.xml
+
+!ENTRY org.eclipse.ui 2 0 2025-12-16 15:23:26.532
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-12-16 15:23:26.532
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2025-12-16 15:23:27.101
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-12-16 15:23:27.101
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-16 15:23:33.582
+!MESSAGE Command list starting LS: org.springframework.tooling.boot.ls
+START:
+/opt/sts/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_21.0.3.v20240426-1530/jre/bin/java
+-cp
+/opt/sts/plugins/org.springframework.tooling.boot.ls_1.55.1.202406141939/servers/spring-boot-language-server/BOOT-INF/classes:/opt/sts/plugins/org.springframework.tooling.boot.ls_1.55.1.202406141939/servers/spring-boot-language-server/BOOT-INF/lib/*
+-Dsts.lsp.client=eclipse
+-Xmx1024m
+-XX:TieredStopAtLevel=1
+-Xlog:jni+resolve=off
+-Dspring.config.location=file:/opt/sts/plugins/org.springframework.tooling.boot.ls_1.55.1.202406141939/servers/spring-boot-language-server/BOOT-INF/classes/application.properties
+-XX:ErrorFile=/home/labuser/Documents/TCS_ANOTHER_WP/.metadata/.plugins/org.springframework.tooling.boot.ls/fatal-error-spring-boot_1765898613581
+org.springframework.ide.vscode.boot.app.BootLanguageServerBootApp
+--languageserver.hover-timeout=225
+END
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-16 15:23:33.583
+!MESSAGE DelegatingStreamConnectionProvider - Starting Boot LS
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-16 15:23:33.605
+!MESSAGE Started org.springframework.tooling.boot.ls LS process 3420
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-16 15:23:35.128
+!MESSAGE Boot project ADDED: Order
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-16 15:23:35.129
+!MESSAGE Starting Boot LS...
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-16 15:23:35.130
+!MESSAGE Started Boot LS process
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-16 15:23:35.135
+!MESSAGE Boot project ADDED: UserSpace
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-16 15:23:35.136
+!MESSAGE Boot project ADDED: employeeservice
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-16 15:23:35.136
+!MESSAGE Boot project ADDED: eureka
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-16 15:23:35.136
+!MESSAGE Boot project ADDED: irctcapplication
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-16 15:23:35.137
+!MESSAGE Boot project ADDED: laptopservice
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-16 15:23:35.137
+!MESSAGE Boot project ADDED: orderservice
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-16 15:23:35.146
+!MESSAGE Boot project ADDED: productservice
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-16 15:23:35.147
+!MESSAGE Boot project ADDED: userservice
+!SESSION 2025-12-17 04:39:37.458 -----------------------------------------------
+eclipse.buildId=4.23.1.202406150140
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os linux -ws gtk -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+!ENTRY ch.qos.logback.classic 1 0 2025-12-17 04:39:42.991
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.core.resources 2 10035 2025-12-17 04:39:46.671
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY ch.qos.logback.classic 1 0 2025-12-17 04:39:47.761
+!MESSAGE Logback config file: /home/labuser/Documents/TCS_ANOTHER_WP/.metadata/.plugins/org.eclipse.m2e.logback/logback.2.6.1.20240411-1122.xml
+
+!ENTRY org.eclipse.ui 2 0 2025-12-17 04:39:48.510
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-12-17 04:39:48.510
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2025-12-17 04:39:49.064
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-12-17 04:39:49.064
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-17 04:39:55.176
+!MESSAGE Command list starting LS: org.springframework.tooling.boot.ls
+START:
+/opt/sts/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_21.0.3.v20240426-1530/jre/bin/java
+-cp
+/opt/sts/plugins/org.springframework.tooling.boot.ls_1.55.1.202406141939/servers/spring-boot-language-server/BOOT-INF/classes:/opt/sts/plugins/org.springframework.tooling.boot.ls_1.55.1.202406141939/servers/spring-boot-language-server/BOOT-INF/lib/*
+-Dsts.lsp.client=eclipse
+-Xmx1024m
+-XX:TieredStopAtLevel=1
+-Xlog:jni+resolve=off
+-Dspring.config.location=file:/opt/sts/plugins/org.springframework.tooling.boot.ls_1.55.1.202406141939/servers/spring-boot-language-server/BOOT-INF/classes/application.properties
+-XX:ErrorFile=/home/labuser/Documents/TCS_ANOTHER_WP/.metadata/.plugins/org.springframework.tooling.boot.ls/fatal-error-spring-boot_1765946395175
+org.springframework.ide.vscode.boot.app.BootLanguageServerBootApp
+--languageserver.hover-timeout=225
+END
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:39:55.177
+!MESSAGE DelegatingStreamConnectionProvider - Starting Boot LS
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-17 04:39:55.196
+!MESSAGE Started org.springframework.tooling.boot.ls LS process 4321
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:39:56.455
+!MESSAGE Boot project ADDED: Order
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:39:56.457
+!MESSAGE Starting Boot LS...
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:39:56.459
+!MESSAGE Started Boot LS process
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:39:56.464
+!MESSAGE Boot project ADDED: UserSpace
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:39:56.466
+!MESSAGE Boot project ADDED: employeeservice
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:39:56.466
+!MESSAGE Boot project ADDED: eureka
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:39:56.470
+!MESSAGE Boot project ADDED: irctcapplication
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:39:56.470
+!MESSAGE Boot project ADDED: laptopservice
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:39:56.471
+!MESSAGE Boot project ADDED: orderservice
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:39:56.471
+!MESSAGE Boot project ADDED: productservice
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:39:56.475
+!MESSAGE Boot project ADDED: userservice
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:40:36.240
+!MESSAGE Classpath changed for project: employeeservice
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:40:36.248
+!MESSAGE Boot project REMOVED: employeeservice
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:40:49.162
+!MESSAGE Classpath changed for project: eureka
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:40:49.162
+!MESSAGE Boot project REMOVED: eureka
+
+!ENTRY org.eclipse.m2e.logback.appender 4 0 2025-12-17 04:40:50.106
+!MESSAGE Launch configuration EurekaApplication (1) references closed project eureka
+!STACK 1
+org.eclipse.core.runtime.CoreException: Launch configuration EurekaApplication (1) references closed project eureka
+	at org.eclipse.jdt.launching.JavaRuntime.abort(JavaRuntime.java:1867)
+	at org.eclipse.jdt.launching.JavaRuntime.getJavaProject(JavaRuntime.java:1741)
+	at org.eclipse.m2e.jdt.internal.launch.MavenLaunchConfigurationListener.updateLaunchConfiguration(MavenLaunchConfigurationListener.java:64)
+	at org.eclipse.m2e.jdt.internal.launch.MavenLaunchConfigurationListener.launchConfigurationChanged(MavenLaunchConfigurationListener.java:50)
+	at org.eclipse.debug.internal.core.LaunchManager$ConfigurationNotifier.run(LaunchManager.java:220)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.debug.internal.core.LaunchManager$ConfigurationNotifier.notify(LaunchManager.java:204)
+	at org.eclipse.debug.internal.core.LaunchConfigurationWorkingCopy.setDirty(LaunchConfigurationWorkingCopy.java:527)
+	at org.eclipse.debug.internal.core.LaunchConfigurationWorkingCopy.setAttribute(LaunchConfigurationWorkingCopy.java:415)
+	at org.eclipse.m2e.jdt.internal.launch.MavenRuntimeClasspathProvider.disable(MavenRuntimeClasspathProvider.java:409)
+	at org.eclipse.m2e.jdt.internal.launch.MavenRuntimeClasspathProvider.disable(MavenRuntimeClasspathProvider.java:435)
+	at org.eclipse.m2e.jdt.internal.launch.MavenLaunchConfigurationListener.mavenProjectChanged(MavenLaunchConfigurationListener.java:135)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.notifyProjectChangeListeners(ProjectRegistryManager.java:892)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.applyMutableProjectRegistry(ProjectRegistryManager.java:1042)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryRefreshJob.lambda$0(ProjectRegistryRefreshJob.java:162)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryRefreshJob.run(ProjectRegistryRefreshJob.java:106)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+!SUBENTRY 1 org.eclipse.jdt.launching 4 124 2025-12-17 04:40:50.107
+!MESSAGE Launch configuration EurekaApplication (1) references closed project eureka
+
+!ENTRY org.eclipse.m2e.logback.appender 4 0 2025-12-17 04:40:50.108
+!MESSAGE Launch configuration EurekaApplication (1) references closed project eureka
+!STACK 1
+org.eclipse.core.runtime.CoreException: Launch configuration EurekaApplication (1) references closed project eureka
+	at org.eclipse.jdt.launching.JavaRuntime.abort(JavaRuntime.java:1867)
+	at org.eclipse.jdt.launching.JavaRuntime.getJavaProject(JavaRuntime.java:1741)
+	at org.eclipse.m2e.jdt.internal.launch.MavenLaunchConfigurationListener.updateLaunchConfiguration(MavenLaunchConfigurationListener.java:64)
+	at org.eclipse.m2e.jdt.internal.launch.MavenLaunchConfigurationListener.launchConfigurationChanged(MavenLaunchConfigurationListener.java:50)
+	at org.eclipse.debug.internal.core.LaunchManager$ConfigurationNotifier.run(LaunchManager.java:220)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.debug.internal.core.LaunchManager$ConfigurationNotifier.notify(LaunchManager.java:204)
+	at org.eclipse.debug.internal.core.LaunchConfigurationWorkingCopy.setDirty(LaunchConfigurationWorkingCopy.java:527)
+	at org.eclipse.debug.internal.core.LaunchConfigurationWorkingCopy.setAttribute(LaunchConfigurationWorkingCopy.java:415)
+	at org.eclipse.m2e.jdt.internal.launch.MavenRuntimeClasspathProvider.disable(MavenRuntimeClasspathProvider.java:410)
+	at org.eclipse.m2e.jdt.internal.launch.MavenRuntimeClasspathProvider.disable(MavenRuntimeClasspathProvider.java:435)
+	at org.eclipse.m2e.jdt.internal.launch.MavenLaunchConfigurationListener.mavenProjectChanged(MavenLaunchConfigurationListener.java:135)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.notifyProjectChangeListeners(ProjectRegistryManager.java:892)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.applyMutableProjectRegistry(ProjectRegistryManager.java:1042)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryRefreshJob.lambda$0(ProjectRegistryRefreshJob.java:162)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryRefreshJob.run(ProjectRegistryRefreshJob.java:106)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+!SUBENTRY 1 org.eclipse.jdt.launching 4 124 2025-12-17 04:40:50.108
+!MESSAGE Launch configuration EurekaApplication (1) references closed project eureka
+
+!ENTRY org.eclipse.m2e.logback.appender 4 0 2025-12-17 04:40:50.113
+!MESSAGE Launch configuration EurekaApplication (1) references closed project eureka
+!STACK 1
+org.eclipse.core.runtime.CoreException: Launch configuration EurekaApplication (1) references closed project eureka
+	at org.eclipse.jdt.launching.JavaRuntime.abort(JavaRuntime.java:1867)
+	at org.eclipse.jdt.launching.JavaRuntime.getJavaProject(JavaRuntime.java:1741)
+	at org.eclipse.m2e.jdt.internal.launch.MavenLaunchConfigurationListener.updateLaunchConfiguration(MavenLaunchConfigurationListener.java:64)
+	at org.eclipse.m2e.jdt.internal.launch.MavenLaunchConfigurationListener.launchConfigurationChanged(MavenLaunchConfigurationListener.java:50)
+	at org.eclipse.debug.internal.core.LaunchManager$ConfigurationNotifier.run(LaunchManager.java:220)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.debug.internal.core.LaunchManager$ConfigurationNotifier.notify(LaunchManager.java:204)
+	at org.eclipse.debug.internal.core.LaunchManager.launchConfigurationChanged(LaunchManager.java:2010)
+	at org.eclipse.debug.internal.core.LaunchConfigurationWorkingCopy.writeNewFile(LaunchConfigurationWorkingCopy.java:380)
+	at org.eclipse.debug.internal.core.LaunchConfigurationWorkingCopy.doSave0(LaunchConfigurationWorkingCopy.java:259)
+	at org.eclipse.debug.internal.core.LaunchConfigurationWorkingCopy.doSave(LaunchConfigurationWorkingCopy.java:229)
+	at org.eclipse.debug.internal.core.LaunchConfigurationWorkingCopy.doSave(LaunchConfigurationWorkingCopy.java:187)
+	at org.eclipse.m2e.jdt.internal.launch.MavenRuntimeClasspathProvider.disable(MavenRuntimeClasspathProvider.java:411)
+	at org.eclipse.m2e.jdt.internal.launch.MavenRuntimeClasspathProvider.disable(MavenRuntimeClasspathProvider.java:435)
+	at org.eclipse.m2e.jdt.internal.launch.MavenLaunchConfigurationListener.mavenProjectChanged(MavenLaunchConfigurationListener.java:135)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.notifyProjectChangeListeners(ProjectRegistryManager.java:892)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.applyMutableProjectRegistry(ProjectRegistryManager.java:1042)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryRefreshJob.lambda$0(ProjectRegistryRefreshJob.java:162)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryRefreshJob.run(ProjectRegistryRefreshJob.java:106)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+!SUBENTRY 1 org.eclipse.jdt.launching 4 124 2025-12-17 04:40:50.114
+!MESSAGE Launch configuration EurekaApplication (1) references closed project eureka
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:42:42.241
+!MESSAGE Classpath changed for project: UserSpace
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:42:42.242
+!MESSAGE Boot project REMOVED: UserSpace
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:42:58.590
+!MESSAGE Classpath changed for project: Order
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:42:58.590
+!MESSAGE Boot project REMOVED: Order
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:42:58.590
+!MESSAGE Classpath changed for project: laptopservice
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:42:58.590
+!MESSAGE Boot project REMOVED: laptopservice
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:42:58.591
+!MESSAGE Classpath changed for project: orderservice
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:42:58.591
+!MESSAGE Boot project REMOVED: orderservice
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:42:58.591
+!MESSAGE Classpath changed for project: productservice
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:42:58.591
+!MESSAGE Boot project REMOVED: productservice
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:42:58.591
+!MESSAGE Classpath changed for project: userservice
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 04:42:58.592
+!MESSAGE Boot project REMOVED: userservice
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 05:15:53.586
+!MESSAGE Classpath changed for project: customer
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 05:15:53.587
+!MESSAGE Boot project ADDED: customer
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 05:16:20.539
+!MESSAGE Classpath changed for project: customer
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 05:16:20.539
+!MESSAGE Boot project REMOVED: customer
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 05:17:31.120
+!MESSAGE Classpath changed for project: customer1
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 05:17:31.124
+!MESSAGE Boot project ADDED: customer1
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 05:17:31.706
+!MESSAGE Classpath changed for project: customer1
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 05:18:49.510
+!MESSAGE Classpath changed for project: customer1
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 05:18:49.629
+!MESSAGE Classpath changed for project: customer1
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 05:18:50.357
+!MESSAGE Classpath changed for project: customer1
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 05:19:08.641
+!MESSAGE Classpath changed for project: irctcapplication
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 05:19:08.641
+!MESSAGE Boot project REMOVED: irctcapplication
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 05:20:36.524
+!MESSAGE Classpath changed for project: SpringsecurityJWTtoken
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 05:20:36.525
+!MESSAGE Classpath changed for project: customer1
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 05:20:36.525
+!MESSAGE Boot project REMOVED: customer1
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 05:20:38.493
+!MESSAGE Classpath changed for project: SpringsecurityJWTtoken
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 05:20:38.497
+!MESSAGE Boot project ADDED: SpringsecurityJWTtoken
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 05:20:38.611
+!MESSAGE Classpath changed for project: SpringsecurityJWTtoken
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-12-17 05:21:52.523
+!MESSAGE Timeout waiting for data to generate LS hover
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
+	at org.eclipse.lsp4e.jdt.LSJavaHoverProvider.getHoverInfo2(LSJavaHoverProvider.java:65)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:163)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:130)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavaEditorTextHoverProxy.getHoverInfo2(JavaEditorTextHoverProxy.java:89)
+	at org.eclipse.jface.text.TextViewerHoverManager$1.run(TextViewerHoverManager.java:155)
+!SESSION 2025-12-17 06:09:11.067 -----------------------------------------------
+eclipse.buildId=4.23.1.202406150140
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os linux -ws gtk -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+!ENTRY ch.qos.logback.classic 1 0 2025-12-17 06:09:16.877
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.core.resources 2 10035 2025-12-17 06:09:23.752
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY ch.qos.logback.classic 1 0 2025-12-17 06:09:24.771
+!MESSAGE Logback config file: /home/labuser/Documents/TCS_ANOTHER_WP/.metadata/.plugins/org.eclipse.m2e.logback/logback.2.6.1.20240411-1122.xml
+
+!ENTRY org.eclipse.ui 2 0 2025-12-17 06:09:25.625
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-12-17 06:09:25.626
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2025-12-17 06:09:26.167
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-12-17 06:09:26.167
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-17 06:09:32.117
+!MESSAGE Command list starting LS: org.springframework.tooling.boot.ls
+START:
+/opt/sts/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_21.0.3.v20240426-1530/jre/bin/java
+-cp
+/opt/sts/plugins/org.springframework.tooling.boot.ls_1.55.1.202406141939/servers/spring-boot-language-server/BOOT-INF/classes:/opt/sts/plugins/org.springframework.tooling.boot.ls_1.55.1.202406141939/servers/spring-boot-language-server/BOOT-INF/lib/*
+-Dsts.lsp.client=eclipse
+-Xmx1024m
+-XX:TieredStopAtLevel=1
+-Xlog:jni+resolve=off
+-Dspring.config.location=file:/opt/sts/plugins/org.springframework.tooling.boot.ls_1.55.1.202406141939/servers/spring-boot-language-server/BOOT-INF/classes/application.properties
+-XX:ErrorFile=/home/labuser/Documents/TCS_ANOTHER_WP/.metadata/.plugins/org.springframework.tooling.boot.ls/fatal-error-spring-boot_1765951772116
+org.springframework.ide.vscode.boot.app.BootLanguageServerBootApp
+--languageserver.hover-timeout=225
+END
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 06:09:32.118
+!MESSAGE DelegatingStreamConnectionProvider - Starting Boot LS
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-17 06:09:32.143
+!MESSAGE Started org.springframework.tooling.boot.ls LS process 2764
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 06:09:33.527
+!MESSAGE Boot project ADDED: SpringsecurityJWTtoken
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 06:09:33.532
+!MESSAGE Starting Boot LS...
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 06:09:33.535
+!MESSAGE Started Boot LS process
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-12-17 06:09:37.653
+!MESSAGE Timeout waiting for data to generate LS hover
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
+	at org.eclipse.lsp4e.jdt.LSJavaHoverProvider.getHoverInfo2(LSJavaHoverProvider.java:65)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:163)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:130)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavaEditorTextHoverProxy.getHoverInfo2(JavaEditorTextHoverProxy.java:89)
+	at org.eclipse.jface.text.TextViewerHoverManager$1.run(TextViewerHoverManager.java:155)
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-12-17 07:11:42.369
+!MESSAGE Javadoc unavailable. Failed to obtain it.
+!STACK 0
+java.lang.InterruptedException
+	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:386)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2096)
+	at org.eclipse.lsp4e.jdt.LSJavaHoverProvider.getHoverInfo2(LSJavaHoverProvider.java:65)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:163)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:130)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavaEditorTextHoverProxy.getHoverInfo2(JavaEditorTextHoverProxy.java:89)
+	at org.eclipse.jface.text.TextViewerHoverManager$1.run(TextViewerHoverManager.java:155)
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 07:22:45.157
+!MESSAGE Classpath changed for project: productservice
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 07:22:45.157
+!MESSAGE Boot project ADDED: productservice
+!SESSION 2025-12-17 08:50:54.439 -----------------------------------------------
+eclipse.buildId=4.23.1.202406150140
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os linux -ws gtk -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+!ENTRY ch.qos.logback.classic 1 0 2025-12-17 08:51:02.955
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.core.resources 2 10035 2025-12-17 08:51:09.720
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY ch.qos.logback.classic 1 0 2025-12-17 08:51:11.246
+!MESSAGE Logback config file: /home/labuser/Documents/TCS_ANOTHER_WP/.metadata/.plugins/org.eclipse.m2e.logback/logback.2.6.1.20240411-1122.xml
+
+!ENTRY org.eclipse.ui 2 0 2025-12-17 08:51:12.516
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-12-17 08:51:12.516
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2025-12-17 08:51:13.487
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-12-17 08:51:13.487
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-17 08:51:21.749
+!MESSAGE Command list starting LS: org.springframework.tooling.boot.ls
+START:
+/opt/sts/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_21.0.3.v20240426-1530/jre/bin/java
+-cp
+/opt/sts/plugins/org.springframework.tooling.boot.ls_1.55.1.202406141939/servers/spring-boot-language-server/BOOT-INF/classes:/opt/sts/plugins/org.springframework.tooling.boot.ls_1.55.1.202406141939/servers/spring-boot-language-server/BOOT-INF/lib/*
+-Dsts.lsp.client=eclipse
+-Xmx1024m
+-XX:TieredStopAtLevel=1
+-Xlog:jni+resolve=off
+-Dspring.config.location=file:/opt/sts/plugins/org.springframework.tooling.boot.ls_1.55.1.202406141939/servers/spring-boot-language-server/BOOT-INF/classes/application.properties
+-XX:ErrorFile=/home/labuser/Documents/TCS_ANOTHER_WP/.metadata/.plugins/org.springframework.tooling.boot.ls/fatal-error-spring-boot_1765961481748
+org.springframework.ide.vscode.boot.app.BootLanguageServerBootApp
+--languageserver.hover-timeout=225
+END
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 08:51:21.750
+!MESSAGE DelegatingStreamConnectionProvider - Starting Boot LS
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-17 08:51:21.800
+!MESSAGE Started org.springframework.tooling.boot.ls LS process 4032
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 08:51:23.424
+!MESSAGE Boot project ADDED: SpringsecurityJWTtoken
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 08:51:23.424
+!MESSAGE Starting Boot LS...
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 08:51:23.429
+!MESSAGE Started Boot LS process
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-17 08:51:23.429
+!MESSAGE Boot project ADDED: productservice
